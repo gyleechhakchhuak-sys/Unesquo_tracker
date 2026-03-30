@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Unesquo Tracker</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND (NEW IMAGE WITH STRONG OVERLAY) */
+body {
+    font-family: 'Inter', sans-serif;
+    background: 
+        linear-gradient(rgba(2,6,23,0.88), rgba(2,6,23,0.95)),
+        url('https://wallpaperaccess.com/full/8869546.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(16px);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(2,6,23,0.8);
+    color: white;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border: 1px solid #38bdf8;
+}
+
+/* BUTTON */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    text-align: left;
+    padding: 12px;
+    background: rgba(51, 65, 85, 0.7);
+}
+
+td {
+    padding: 12px;
+}
+
+tr {
+    transition: 0.2s;
+}
+
+tr:hover {
+    background: rgba(51, 65, 85, 0.35);
+}
+
+.rank {
+    font-weight: 600;
+}
+
+/* BADGES */
+.badge {
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.gold { background: #facc15; color: black; }
+.silver { background: #cbd5f5; color: black; }
+.bronze { background: #d97706; color: black; }
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏆 Unesquo Participation Tracker</h1>
+
+<div class="card">
+<h2>Log Participation</h2>
+
+<form>
+    <input type="text" placeholder="Your Name">
+    <input type="text" placeholder="Event Name">
+    <select>
+        <option>Select Role</option>
+        <option>Participant</option>
+        <option>Organizer</option>
+        <option>Volunteer</option>
+    </select>
+    <button type="submit">Submit Entry</button>
+</form>
+
+</div>
+
+<div class="card">
+<h2>Monthly Leaderboard</h2>
+
+<table>
+<tr>
+    <th>Rank</th>
+    <th>Name</th>
+    <th>Score</th>
+</tr>
+
+<tr>
+    <td class="rank"><span class="badge gold">1</span></td>
+    <td>Gylee</td>
+    <td>42</td>
+</tr>
+
+<tr>
+    <td class="rank"><span class="badge silver">2</span></td>
+    <td>Ayush</td>
+    <td>36</td>
+</tr>
+
+<tr>
+    <td class="rank"><span class="badge bronze">3</span></td>
+    <td>Meenakshi</td>
+    <td>28</td>
+</tr>
+
+<tr>
+    <td class="rank">4</td>
+    <td>Umang</td>
+    <td>21</td>
+</tr>
+
+<tr>
+    <td class="rank">5</td>
+    <td>Raj</td>
+    <td>18</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="footer">
+Unesquo • Participation System Prototype
+</div>
+
+</div>
+
+</body>
+</html>
